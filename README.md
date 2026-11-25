@@ -307,7 +307,7 @@ git checkout -b feature/new-feature
 ```
 
 3. Make your changes
-4. Commit your changes
+4. Commit your change
 
 ```bash
 git commit -m "Add new feature"
