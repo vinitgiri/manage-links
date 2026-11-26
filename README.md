@@ -12,7 +12,7 @@ Link Manager allows you to save important URLs, automatically generate useful we
 
   * Website title
   * Description
-  * Favicon / website icon
+  * Favicon / website icons
   * Domain name
 * 💾 **Local Storage** — Links remain saved after refreshing or reopening the browser.
 * ✏️ **Edit Links** — Update the saved URL and automatically regenerate its metadata.
